@@ -6,6 +6,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import NewScreen from './screens/NewScreen';
 import FlatListsExample from './screens/FlatListsExample';
 import FlatListHouse from './screens/FlatListHous';
+import ButtonScreen from './screens/ButtonScreen';
 
 
 
@@ -16,10 +17,11 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator initialRouteName='home'>
-        <Stack.Screen name='home' component={MainScreen}></Stack.Screen>
+        {/* <Stack.Screen name='home' component={MainScreen}></Stack.Screen>
         <Stack.Screen name='new' component={NewScreen}></Stack.Screen>
         <Stack.Screen name='FlatListsExample' component={FlatListsExample}></Stack.Screen>
-        <Stack.Screen name='FlatListHouse' component={FlatListHouse}></Stack.Screen>
+        <Stack.Screen name='FlatListHouse' component={FlatListHouse}></Stack.Screen> */}
+        <Stack.Screen name='ButtonScreen' component={ButtonScreen}></Stack.Screen>  
       </Stack.Navigator>
     </NavigationContainer>
   );
