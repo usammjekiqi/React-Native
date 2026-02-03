@@ -16,7 +16,7 @@ import ButtonScreen from './screens/ButtonScreen';
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator initialRouteName='home'>
+      <Stack.Navigator >
         {/* <Stack.Screen name='home' component={MainScreen}></Stack.Screen>
         <Stack.Screen name='new' component={NewScreen}></Stack.Screen>
         <Stack.Screen name='FlatListsExample' component={FlatListsExample}></Stack.Screen>
